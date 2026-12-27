@@ -60,7 +60,8 @@ n:{
 f:{src:"Conf HGE 2 du 07/12 · Collège d'hépato-gastro-entérologie (CDU-HGE)",s:[
 ["Définition",["Douleur abdominale chronique + troubles du transit, sans lésion organique.","Rome IV : douleur ≥ 1 j/semaine sur 3 mois, début ≥ 6 mois, ≥ 2 liens avec la défécation, la fréquence ou la forme des selles.","Sous-types : SII-C (constipation), SII-D (diarrhée), SII-M (mixte), non classé."]],
 ["Démarche",["Signes d'alarme → examens.","SII-D : NFS, CRP, TSH, anti-transglutaminase, parasitologie, coloscopie avec biopsies."]],
-["Traitement",["Expliquer, rassurer ; FODMAP ; antispasmodiques ; laxatifs ou lopéramide ; hypnose, TCC ; neuromodulateurs."]]],
+["Traitement",["Expliquer, rassurer ; FODMAP ; antispasmodiques ; laxatifs ou lopéramide ; hypnose, TCC ; neuromodulateurs."]],
+["Annales citées dans la conf et idées d'ECOS",["Annales : EDN octobre 2024, P1, KFP 21 : diagnostic de colopathie fonctionnelle.","ECOS (entraînement, non officiel) : Interroger, annoncer un SII, rechercher les signes d'alarme."]]],
 pg:"Le ballonnement isolé n'est pas une alarme. Une tante atteinte de CCR n'est pas un antécédent au 1er degré."}},
 
 {id:"cons",u:"dig",t:"Constipation",start:1,
@@ -73,7 +74,8 @@ n:{
 f:{src:"Conf gastro · CDU-HGE",s:[
 ["Définition",["&lt; 3 selles/semaine et/ou dyschésie ; chronique ≥ 6 mois.","Deux mécanismes : transit lent, trouble de l'évacuation (dyssynergie, rectocèle)."]],
 ["Bilan",["Toucher rectal ; alarmes → coloscopie.","Manométrie anorectale si dyschésie et échec."]],
-["Traitement",["Règles hygiéno-diététiques, macrogol, rééducation.","Sujet âgé : attention au fécalome (diarrhée paradoxale)."]]],
+["Traitement",["Règles hygiéno-diététiques, macrogol, rééducation.","Sujet âgé : attention au fécalome (diarrhée paradoxale)."]],
+["Annales citées dans la conf et idées d'ECOS",["Annales : ECN 2022, QI 114 (opioïdes). Épreuve test avril 2023, DP 13.","ECOS (entraînement, non officiel) : Interroger une constipation, faire l'examen anorectal, expliquer les mesures hygiéno-diététiques."]]],
 pg:"Constipation de novo après 50 ans = coloscopie. La fréquence normale n'exclut pas une constipation (dyschésie)."}},
 
 {id:"hemo",u:"dig",t:"Hémorroïdes",start:1,
@@ -87,7 +89,8 @@ f:{src:"Conf gastro · CDU-HGE (proctologie)",s:[
 ["Anatomie",["Plexus normaux : interne (au-dessus de la ligne pectinée), externe (en dessous). Maladie = symptômes.","Pas de dégénérescence."]],
 ["Internes",["Rectorragies rouges en fin de selle, prolapsus (stades I à IV selon qu'il rentre seul, manuellement ou pas).","Facteurs : constipation, efforts, grossesse, post-partum."]],
 ["Thrombose externe",["Douleur brutale, nodule bleuté.","AINS courts, antalgiques, transit ; incision ou excision si très douloureuse."]],
-["Différentiels",["Fissure : douleur rythmée par la selle, contracture sphinctérienne ; laxatifs, topiques, puis dérivés nitrés ou toxine botulique, chirurgie.","Abcès : incision en urgence.","Cancer du rectum ou de l'anus : toucher rectal, coloscopie."]]],
+["Différentiels",["Fissure : douleur rythmée par la selle, contracture sphinctérienne ; laxatifs, topiques, puis dérivés nitrés ou toxine botulique, chirurgie.","Abcès : incision en urgence.","Cancer du rectum ou de l'anus : toucher rectal, coloscopie."]],
+["Annales citées dans la conf et idées d'ECOS",["Annales : ECN 2022, DCP1 DP1, Q6-7. ECNi 2023, mini-dossier de proctologie.","ECOS (entraînement, non officiel) : Reconnaître une thrombose à l'inspection, annoncer le traitement, explorer des rectorragies."]]],
 pg:"Toute rectorragie ne vient pas des hémorroïdes, même si elles sont visibles. La thrombose externe n'est pas précancéreuse."}},
 
 {id:"ccr",u:"dig",t:"Cancer colorectal",start:1,
@@ -104,7 +107,8 @@ f:{src:"Conf gastro · CDU-HGE · INCa",s:[
 ["Facteurs de risque",["Âge, antécédents personnels ou familiaux, MICI colique, Lynch (gènes MMR), PAF (gène APC), tabac, obésité, viande rouge, alcool."]],
 ["Diagnostic",["Rectorragies, anémie ferriprive, transit modifié, syndrome rectal (ténesme, épreintes, faux besoins), occlusion, perforation.","Coloscopie + biopsies ; TDM TAP ; IRM pelvienne (rectum)."]],
 ["Traitement",["Côlon : colectomie + curage ; chimio adjuvante si N+.","Rectum : néoadjuvant puis exérèse du mésorectum.","Métastases hépatiques résécables : chirurgie ± chimio périopératoire."]],
-["Dépistage",["Test fécal immunologique tous les 2 ans de 50 à 74 ans.","Risque élevé : coloscopie ; très élevé : oncogénétique."]]],
+["Dépistage",["Test fécal immunologique tous les 2 ans de 50 à 74 ans.","Risque élevé : coloscopie ; très élevé : oncogénétique."]],
+["Annales citées dans la conf et idées d'ECOS",["Annales : EDN octobre 2023, P3, DP 19 : dépistage colorectal.","ECOS (entraînement, non officiel) : Expliquer le test immunologique ou annoncer une coloscopie ; distinguer dépistage et diagnostic."]]],
 pg:"Le test fécal ne confirme jamais un cancer. L'ACE ne sert pas au diagnostic. Une anémie ferriprive de l'homme ou de la femme ménopausée = endoscopies haute et basse."}},
 
 {id:"oeso",u:"dig",t:"Cancer de l'œsophage",start:1,
@@ -118,7 +122,8 @@ f:{src:"Conf gastro · CDU-HGE (approfondi)",s:[
 ["Deux cancers",["Épidermoïde : alcool + tabac, tiers moyen ou supérieur ; cancers ORL et pulmonaires associés.","Adénocarcinome : RGO → EBO (métaplasie intestinale) → dysplasie → cancer ; tiers inférieur, obésité."]],
 ["Clinique",["Dysphagie progressive, amaigrissement, dénutrition.","Extension : dysphonie (récurrent), toux à la déglutition (fistule), adénopathie sus-claviculaire."]],
 ["Bilan",["FOGD + biopsies (+ Lugol), TDM TAP, TEP-TDM, écho-endoscopie, examen ORL si épidermoïde.","État nutritionnel, fonctions cardiaque, respiratoire, hépatique (opérabilité)."]],
-["Traitement",["RCP. Endoscopie si superficiel ; radiochimiothérapie ± chirurgie ; renutrition ; prothèse palliative."]]],
+["Traitement",["RCP. Endoscopie si superficiel ; radiochimiothérapie ± chirurgie ; renutrition ; prothèse palliative."]],
+["Annales citées dans la conf et idées d'ECOS",["Annales : ECNi juin 2024, P1, QI 61 : les deux types histologiques.","ECOS (entraînement, non officiel) : Interroger une dysphagie, expliquer l'endoscopie, évaluer l'état nutritionnel."]]],
 pg:"Toute dysphagie de l'adulte = endoscopie. EBO : surveillance endoscopique selon la longueur et la dysplasie."}},
 
 {id:"esto",u:"dig",t:"Cancer de l'estomac",start:1,
@@ -132,7 +137,8 @@ f:{src:"Conf gastro · CDU-HGE (approfondi)",s:[
 ["Types",["Adénocarcinome (90 %) : intestinal ou diffus (linite).","Lymphome du MALT (lié à <i>H. pylori</i> : l'éradication peut suffire).","GIST (tumeur stromale, c-KIT, traitement : chirurgie ± imatinib)."]],
 ["Clinique",["Épigastralgies, AEG (altération de l'état général), anémie, vomissements (sténose pylorique), hémorragie.","Ganglion de Troisier, ascite, nodule ombilical."]],
 ["Bilan et traitement",["FOGD + biopsies, TDM TAP, cœlioscopie si avancé.","Chimio périopératoire + gastrectomie + curage D2 ; B12 à vie si totale."]],
-["Prévention",["Éradication d'<i>H. pylori</i> ; dépistage des apparentés ; CDH1 : gastrectomie prophylactique."]]],
+["Prévention",["Éradication d'<i>H. pylori</i> ; dépistage des apparentés ; CDH1 : gastrectomie prophylactique."]],
+["Annales citées dans la conf et idées d'ECOS",["Annales : Épreuve test mars 2023 : symptômes et extension du cancer gastrique.","ECOS (entraînement, non officiel) : Interroger devant un amaigrissement ou une épigastralgie, expliquer l'endoscopie avec biopsies."]]],
 pg:"Un ulcère gastrique est toujours biopsié et contrôlé après traitement (cancer ulcériforme)."}},
 
 {id:"panc",u:"dig",t:"Cancer du pancréas",start:1,
@@ -146,7 +152,8 @@ f:{src:"Conf gastro · CDU-HGE (approfondi)",s:[
 ["Facteurs de risque",["Tabac (n°1), âge, obésité, diabète, pancréatite chronique, TIPMP (tumeur intracanalaire papillaire et mucineuse), formes génétiques (BRCA2, Lynch…)."]],
 ["Clinique",["Tête : ictère cholestatique indolore, grosse vésicule.","Corps et queue : douleur épigastrique transfixiante, calmée penché en avant ; découverte souvent tardive.","AEG, diabète récent, thrombose veineuse (phlébite migratrice)."]],
 ["Bilan",["TDM pancréatique, écho-endoscopie + biopsie, CA 19-9 (suivi).","Résécable, borderline, localement avancé ou métastatique selon les vaisseaux."]],
-["Traitement",["DPC (tête) ou splénopancréatectomie gauche (queue) + chimio adjuvante.","Palliatif : prothèse biliaire, chimiothérapie, antalgie."]]],
+["Traitement",["DPC (tête) ou splénopancréatectomie gauche (queue) + chimio adjuvante.","Palliatif : prothèse biliaire, chimiothérapie, antalgie."]],
+["Annales citées dans la conf et idées d'ECOS",["Annales : EDN octobre 2023, P3, QI 10. ECNi juin 2023, QI 29.","ECOS (entraînement, non officiel) : Évaluer un ictère, expliquer le scanner, reconnaître un diabète atypique avec amaigrissement."]]],
 pg:"Ictère + grosse vésicule = tumeur ; ictère + petite vésicule douloureuse = plutôt lithiase. Le CA 19-9 n'est pas un test diagnostique."}},
 
 {id:"pc",u:"dig",t:"Pancréatite chronique",start:1,
@@ -160,6 +167,7 @@ f:{src:"Conf gastro · CDU-HGE (approfondi)",s:[
 ["Évolution",["Phase douloureuse avec poussées de PA (pancréatite aiguë), puis, après 5 à 10 ans, insuffisances exocrine et endocrine, douleur moins forte."]],
 ["Diagnostic",["Calcifications au scanner ; Wirsung irrégulier ; élastase fécale basse (insuffisance exocrine)."]],
 ["Complications",["Pseudo-kystes, cholestase, HTP segmentaire, sténose duodénale, cancer (surveillance)."]],
-["Traitement",["Sevrage alcool et tabac, antalgie, extraits pancréatiques, insuline, endoscopie ou chirurgie."]]],
+["Traitement",["Sevrage alcool et tabac, antalgie, extraits pancréatiques, insuline, endoscopie ou chirurgie."]],
+["Annales citées dans la conf et idées d'ECOS",["Annales : ECN juillet 2020, DCP3 DP1 : pancréatite chronique calcifiante.","ECOS (entraînement, non officiel) : Expliquer la substitution enzymatique, le sevrage et la surveillance du diabète."]]],
 pg:"La lipase est souvent normale dans la pancréatite chronique. Diabète de la PC : déficit en glucagon aussi, d'où des hypoglycémies sévères sous insuline."}}
 ];
