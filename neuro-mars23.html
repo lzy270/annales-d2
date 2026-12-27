@@ -648,7 +648,6 @@ const EXAM = {
 "opts": [
 "Réalisation d’une IRM cérébrale à la recherche d’une lésion secondaire sous-jacente .",
 "Réalisation d’un scanner thoraco abdomino pelvien à la recherche d’une récidive néoplasique",
-"Réalisation d’un scanner thoraco abdomino pelvien à la recherche d’une récidive néoplasique",
 "Réalisation d’une imagerie cérébrale avec injection à la recherche d’une malformation artérielle ou veineuse",
 "Corticothérapie au long cours pour lutter contre l’hypertension intra crânienne",
 "Traitement de l’hypertension artérielle chronique pour un objectif tensionnel ≤ 140/90 mmHg",
@@ -657,18 +656,18 @@ const EXAM = {
 "Réalisation d’une échographie cardiaque à la recherche d’un thrombus",
 "Prescription d’une anti agrégation plaquettaire en prévention secondaire",
 "Traitement par Statine en prévention secondaire",
-"Réalisation d’un bilan de coagulation (plaquettes, TP,"
+"Réalisation d’un bilan de coagulation (plaquettes, TP, TCA)",
+"Réalisation d’un Holter ECG de 24 h"
 ],
 "ok": [
 0,
 1,
 2,
-3,
-5,
-7,
-11
+4,
+6,
+10
 ],
-"expl": "<div class=\"offi\"><b>Correction officielle</b><p>TCA) Faux M. Réalisation d’un Holter ECG de 24h</p></div>",
+"expl": "<p>⚠️ Une proposition était en double et la fin du corrigé mal recopiée : question remise au propre d'après le nombre de réponses annoncé (6 au maximum).</p>",
 "retenir": "Après une hémorragie cérébrale chez un ex-cancéreux : IRM, TDM TAP, imagerie vasculaire, ETT, bilan de coagulation ; PA ≤ 130/80 à long terme."
 }
 ],
@@ -1276,7 +1275,7 @@ function drawCorr(d){const dp=EXAM.dps[d];const answered=S&&Object.keys(S.ans).l
  $("#corrMain").querySelectorAll("[data-ov]").forEach(b=>b.onclick=()=>{S.override=S.override||{};S.override[b.dataset.ov]=+b.dataset.v;store.set(S);drawCorr(d)});
  const c=$("#course"),grid=$("#corrGrid");
  if(dp.cours){grid.classList.remove("solo");c.hidden=false;
-  c.innerHTML=`<div class="row"><h3>Cours résumé · ${dp.id}</h3><span class="spacer"></span><button class="btn small coursebtn" id="cToggle">Afficher</button></div><div class="cbody">${dp.cours.replace(/data-img="(\w+)"/g,(m,k)=>`src="${IMGS[k]}" data-zoom`)}</div>${SOURCES?`<p class="small" style="margin-top:16px">Sources : ${SOURCES}</p>`:""}`;
+  c.innerHTML=`<div class="row"><h3>Cours résumé · ${dp.id}</h3><span class="spacer"></span><button class="btn small coursebtn" id="cToggle">Afficher</button></div><div class="cbody">${(dp.cours||"<h4>À retenir</h4><ul>"+dp.qs.filter(q=>q.retenir).map(q=>`<li>${q.retenir}</li>`).join("")+"</ul>").replace(/data-img="(\w+)"/g,(m,k)=>`src="${IMGS[k]}" data-zoom`)}</div>${SOURCES?`<p class="small" style="margin-top:16px">Sources : ${SOURCES}</p>`:""}`;
   if(matchMedia("(max-width:900px)").matches){c.classList.add("collapsed");const t=$("#cToggle");t.onclick=()=>{c.classList.toggle("collapsed");t.textContent=c.classList.contains("collapsed")?"Afficher":"Masquer"}}
  }else{c.hidden=true;grid.classList.add("solo");if(SOURCES)$("#corrMain").insertAdjacentHTML("beforeend",`<p class="small" style="margin-top:26px">Sources : ${SOURCES}</p>`)}
 }

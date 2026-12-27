@@ -860,11 +860,12 @@ const EXAM = {
 "Une atrophie prédominante des noyaux gris centraux",
 "Une absence d’anomalie ventriculaire à l’IRM cérébrale"
 ],
+"neut": [2],
 "ok": [
 0,
 1
 ],
-"expl": "<p>Triade de Hakim et Adams : <b>marche, urines, cognition<\/b>. IRM : dilatation des quatre ventricules sans atrophie corticale proportionnée. ⚠️ Deux propositions identiques (« dilatation des quatre ventricules ») sont notées l'une vraie, l'autre fausse : erreur de saisie du sujet.<\/p><details class=\"offi\"><summary><b>Correction officielle<\/b><\/summary><ul><li><b>A.<\/b> L’hydrocéphalie chronique de l’adulte s’accompagne de peu d’atrophie corticale.<\/li><li><b>B.<\/b> Le diagnostic repose sur l’IRM cérébrale montrant une dilatation tétraventriculaire.<\/li><li><b>C.<\/b> Il s’agit d’une hydrocéphalie communicante, sans mécanisme obstructif aigu.<\/li><li><b>D.<\/b> Il n’existe pas d’atrophie spécifique des noyaux gris centraux dans cette pathologie.<\/li><li><b>E.<\/b> L’IRM met en évidence des anomalies ventriculaires nécessaires au diagnostic.<\/li><\/ul><\/details>",
+"expl": "<p>Triade de Hakim et Adams : <b>marche, urines, cognition<\/b>. IRM : dilatation des quatre ventricules sans atrophie corticale proportionnée. ⚠️ Deux propositions identiques (« dilatation des quatre ventricules ») étaient notées l'une vraie, l'autre fausse : erreur du sujet, la C ne compte donc pas ici.<\/p><details class=\"offi\"><summary><b>Correction officielle<\/b><\/summary><ul><li><b>A.<\/b> L’hydrocéphalie chronique de l’adulte s’accompagne de peu d’atrophie corticale.<\/li><li><b>B.<\/b> Le diagnostic repose sur l’IRM cérébrale montrant une dilatation tétraventriculaire.<\/li><li><b>C.<\/b> Il s’agit d’une hydrocéphalie communicante, sans mécanisme obstructif aigu.<\/li><li><b>D.<\/b> Il n’existe pas d’atrophie spécifique des noyaux gris centraux dans cette pathologie.<\/li><li><b>E.<\/b> L’IRM met en évidence des anomalies ventriculaires nécessaires au diagnostic.<\/li><\/ul><\/details>",
 "retenir": "<span class=\"note\">Item 109<\/span> · Marche + urines + mémoire = <b>hydrocéphalie chronique<\/b>."
 },
 {
@@ -1244,7 +1245,7 @@ function drawCorr(d){const dp=EXAM.dps[d];const answered=S&&Object.keys(S.ans).l
  $("#corrMain").querySelectorAll("[data-ov]").forEach(b=>b.onclick=()=>{S.override=S.override||{};S.override[b.dataset.ov]=+b.dataset.v;store.set(S);drawCorr(d)});
  const c=$("#course"),grid=$("#corrGrid");
  if(dp.cours){grid.classList.remove("solo");c.hidden=false;
-  c.innerHTML=`<div class="row"><h3>Cours résumé · ${dp.id}</h3><span class="spacer"></span><button class="btn small coursebtn" id="cToggle">Afficher</button></div><div class="cbody">${dp.cours.replace(/data-img="(\w+)"/g,(m,k)=>`src="${IMGS[k]}" data-zoom`)}</div>${SOURCES?`<p class="small" style="margin-top:16px">Sources : ${SOURCES}</p>`:""}`;
+  c.innerHTML=`<div class="row"><h3>Cours résumé · ${dp.id}</h3><span class="spacer"></span><button class="btn small coursebtn" id="cToggle">Afficher</button></div><div class="cbody">${(dp.cours||"<h4>À retenir</h4><ul>"+dp.qs.filter(q=>q.retenir).map(q=>`<li>${q.retenir}</li>`).join("")+"</ul>").replace(/data-img="(\w+)"/g,(m,k)=>`src="${IMGS[k]}" data-zoom`)}</div>${SOURCES?`<p class="small" style="margin-top:16px">Sources : ${SOURCES}</p>`:""}`;
   if(matchMedia("(max-width:900px)").matches){c.classList.add("collapsed");const t=$("#cToggle");t.onclick=()=>{c.classList.toggle("collapsed");t.textContent=c.classList.contains("collapsed")?"Afficher":"Masquer"}}
  }else{c.hidden=true;grid.classList.add("solo");if(SOURCES)$("#corrMain").insertAdjacentHTML("beforeend",`<p class="small" style="margin-top:26px">Sources : ${SOURCES}</p>`)}
 }

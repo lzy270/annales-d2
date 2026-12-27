@@ -789,7 +789,7 @@ const EXAM = {
 {
 "type": "qroc",
 "q": "<p>Quels sont les risques majeurs associés aux épisodes psychotiques du post-partum ? (2 réponses attendues)<\/p>",
-"kw": [
+"grp": [["infanticide","enfanticide"],["suicid","auto agressi"]], "kw": [
 [
 "infanticide",
 0.5
@@ -1575,7 +1575,7 @@ function grade(d,i){const q=EXAM.dps[d].qs[i];let a=S.ans[d+"-"+i];const k=d+"-"
   let n=0;for(let k2=0;k2<q.opts.length;k2++){if(a.includes(k2)!==q.ok.includes(k2))n++}
   return n===0?1:n===1?.5:n===2?.2:0}
  if(q.type==="self")return 0;
- if(q.type==="qroc"){const s=norm(a);if(q.kwsum){const a1=/infanticid|enfanticid/.test(s),b1=/suicid/.test(s);return (a1?.5:0)+(b1?.5:0)}if(q.kw){let m=0;q.kw.forEach(([kk,v])=>{if(s.includes(norm(kk)))m=Math.max(m,v)});return m}return (q.keys||[]).some(kk=>s.includes(norm(kk)))?1:0}
+ if(q.type==="qroc"){const s=norm(a);if(q.kwsum){const a1=/infanticid|enfanticid/.test(s),b1=/suicid/.test(s);return (a1?.5:0)+(b1?.5:0)}if(q.grp)return q.grp.filter(gr=>gr.some(kk=>s.includes(norm(kk)))).length/q.grp.length;if(q.kw){let m=0;q.kw.forEach(([kk,v])=>{if(s.includes(norm(kk)))m=Math.max(m,v)});return m}return (q.keys||[]).some(kk=>s.includes(norm(kk)))?1:0}
  if(q.type==="qzone"){return a&&inPoly(a.x*q.zoneW,a.y*q.zoneH,q.zone)?1:0}
  return 0}
 function f1(x){return (Math.round(x*100)/100).toString().replace(".",",")}
@@ -1643,7 +1643,7 @@ function drawCorr(d){const dp=EXAM.dps[d];const answered=S&&Object.keys(S.ans).l
  $("#corrMain").querySelectorAll("[data-ov]").forEach(b=>b.onclick=()=>{S.override=S.override||{};S.override[b.dataset.ov]=+b.dataset.v;store.set(S);drawCorr(d)});
  const c=$("#course"),grid=$("#corrGrid");
  if(dp.cours){grid.classList.remove("solo");c.hidden=false;
-  c.innerHTML=`<div class="row"><h3>Cours résumé · ${dp.id}</h3><span class="spacer"></span><button class="btn small coursebtn" id="cToggle">Afficher</button></div><div class="cbody">${dp.cours.replace(/data-img="(\w+)"/g,(m,k)=>`src="${IMGS[k]}" data-zoom`)}</div>${SOURCES?`<p class="small" style="margin-top:16px">Sources : ${SOURCES}</p>`:""}`;
+  c.innerHTML=`<div class="row"><h3>Cours résumé · ${dp.id}</h3><span class="spacer"></span><button class="btn small coursebtn" id="cToggle">Afficher</button></div><div class="cbody">${(dp.cours||"<h4>À retenir</h4><ul>"+dp.qs.filter(q=>q.retenir).map(q=>`<li>${q.retenir}</li>`).join("")+"</ul>").replace(/data-img="(\w+)"/g,(m,k)=>`src="${IMGS[k]}" data-zoom`)}</div>${SOURCES?`<p class="small" style="margin-top:16px">Sources : ${SOURCES}</p>`:""}`;
   if(matchMedia("(max-width:900px)").matches){c.classList.add("collapsed");const t=$("#cToggle");t.onclick=()=>{c.classList.toggle("collapsed");t.textContent=c.classList.contains("collapsed")?"Afficher":"Masquer"}}
  }else{c.hidden=true;grid.classList.add("solo");if(SOURCES)$("#corrMain").insertAdjacentHTML("beforeend",`<p class="small" style="margin-top:26px">Sources : ${SOURCES}</p>`)}
 }
