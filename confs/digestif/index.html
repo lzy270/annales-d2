@@ -123,7 +123,7 @@ textarea:focus-visible,button:focus-visible{outline:3px solid var(--neu);outline
 const $=s=>document.querySelector(s);
 let cur=null,node=null,path=[];const done=new Set(JSON.parse((()=>{try{return localStorage.getItem("qrocDone")||"[]"}catch(e){return"[]"}})()));
 function save(){try{localStorage.setItem("qrocDone",JSON.stringify([...done]))}catch(e){}}
-const ALL=[...(window.IT||[]).map(i=>Object.assign(i,{g:i.u==="neuro"?"Neuro · 10/12":"Gastro · conf 2026"})),...(window.IT2||[])].filter(i=>i.u===window.UE);const BG=Object.keys(window.BIG||{}).filter(k=>window.BIG[k].u===window.UE);const GR=[...new Set([...BG.filter(k=>!ALL.some(i=>i.g===k)),...ALL.map(i=>i.g)])];let CURG=null;
+const ALL=[...(window.IT||[]).map(i=>Object.assign(i,{g:i.u==="neuro"?"Neuro · 10/12":"HGE 2 · 07/12"})),...(window.IT2||[])].filter(i=>i.u===window.UE);const BG=Object.keys(window.BIG||{}).filter(k=>window.BIG[k].u===window.UE);const GR=[...new Set([...BG.filter(k=>!ALL.some(i=>i.g===k)),...ALL.map(i=>i.g)])];let CURG=null;
 const CL={neuro:"n",dig:"d",cardio:"c",pneumo:"p",infectio:"i"};
 function nav(){const g=CURG;$("#groups").innerHTML=GR.map(x=>{const L=ALL.filter(i=>i.g===x),d=L.filter(i=>done.has(i.id)).length;return `<button class="gr" data-g="${x}" aria-pressed="${x===g}">${x}<small>${L.length?d+"/"+L.length:"arbre"}</small></button>`}).join("");
  document.querySelectorAll("#groups .gr").forEach(b=>b.onclick=()=>openG(b.dataset.g));

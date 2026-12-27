@@ -160,7 +160,7 @@ n:{
 4:{q:"Quel traitement proposes-tu ?",a:L("Expliquer le trouble de l'axe intestin-cerveau, rassurer, alliance thérapeutique.","Conseils alimentaires ; régime pauvre en <b>FODMAP</b> 4 à 8 semaines si besoin, avec un diététicien.","Antispasmodiques (douleur), <b>lopéramide</b> (diarrhée) ; laxatif osmotique si constipation.","Si échec : hypnose, thérapies cognitives, antidépresseurs à faible dose comme neuromodulateurs."),s:"Traitement"},
 5:{q:"Que fais-tu ?",a:L("Le diagnostic de SII n'est plus retenu tant qu'une cause organique n'est pas éliminée : <b>coloscopie</b> (CCR, MICI) et bilan biologique."),u:1,s:"Alarme → coloscopie"}
 },
-f:{src:"Conf gastro 2026 · Collège d'hépato-gastro-entérologie (CDU-HGE)",s:[
+f:{src:"Conf HGE 2 du 07/12 · Collège d'hépato-gastro-entérologie (CDU-HGE)",s:[
 ["Définition",["Douleur abdominale chronique + troubles du transit, sans lésion organique.","Rome IV : douleur ≥ 1 j/semaine sur 3 mois, début ≥ 6 mois, ≥ 2 liens avec la défécation, la fréquence ou la forme des selles.","Sous-types : SII-C (constipation), SII-D (diarrhée), SII-M (mixte), non classé."]],
 ["Démarche",["Signes d'alarme → examens.","SII-D : NFS, CRP, TSH, anti-transglutaminase, parasitologie, coloscopie avec biopsies."]],
 ["Traitement",["Expliquer, rassurer ; FODMAP ; antispasmodiques ; laxatifs ou lopéramide ; hypnose, TCC ; neuromodulateurs."]]],
