@@ -100,12 +100,12 @@ textarea:focus-visible,button:focus-visible{outline:3px solid var(--neu);outline
 <header class="wrap top">
   <a href="../../index.html#confs" style="display:inline-block;margin:0 0 10px;font-weight:700;color:inherit;text-decoration:none;opacity:.8">← Annales D2</a>
   <h1>Neurologie : confs en QCM et en arbres</h1>
-  <p>Choisis une conf. En haut, <b>🌳 l'arbre du Collège</b> couvre tous les cas des items de la conf (explorer ou <b>🩺 cas cliniques</b> notés). En dessous, les dossiers de la conf, chacun en <b>☑️ QCM interactif</b> (la conf telle quelle, notée façon EDN) et en <b>🌱 Arbre QROC</b> (tu réponds avec tes mots avant de voir la correction). La fiche à droite reprend l'essentiel.</p>
+  <p>Choisis une conf. En haut, <b>🌳 l'arbre à choix</b> : tu explores les conduites à tenir, ou tu te testes avec les <b>🩺 cas cliniques</b> notés. En dessous, les dossiers de la conf en <b>☑️ QCM</b>, notés façon EDN, avec l'essentiel à côté.</p>
   <div class="groups" id="groups" aria-label="Confs"></div>
 </header>
 <main class="wrap">
   <section id="big" hidden></section>
-  <div id="dosW"><h2 class="cx-sep">Dossiers de la conf : QCM interactif et QROC</h2><nav class="items" id="items" aria-label="Dossiers"></nav>
+  <div id="dosW"><h2 class="cx-sep">Les dossiers de la conf en QCM</h2><nav class="items" id="items" aria-label="Dossiers"></nav>
   <div class="grid">
     <section class="tree" id="tree" aria-live="polite"></section>
     <article class="fiche" id="fiche"></article>
@@ -115,6 +115,7 @@ textarea:focus-visible,button:focus-visible{outline:3px solid var(--neu);outline
 <script>window.UE="neuro"</script>
 <script src="data.js"></script>
 <script src="qcm_nd.js"></script>
+<script src="big_neuro1.js"></script>
 <script src="big_neuro2.js"></script>
 <script src="college.js"></script>
 <script>{
@@ -130,9 +131,9 @@ function nav(){const g=CURG;$("#groups").innerHTML=GR.map(x=>{const L=ALL.filter
  document.querySelectorAll("#items .it").forEach(b=>b.onclick=()=>open(b.dataset.id))}
 function openG(g){const f=ALL.find(i=>i.g===g);if(f){open(f.id);return}const gc=CURG!==g;CURG=g;cur=null;nav();if(gc)window.renderBig(g);try{history.replaceState(null,"","#"+encodeURIComponent(g))}catch(e){}}
 function open(id){cur=ALL.find(i=>i.id===id);const gc=CURG!==cur.g;CURG=cur.g;start();nav();fiche();if(gc)window.renderBig(CURG);try{history.replaceState(null,"","#"+id)}catch(e){}}
-let MODE="arbre",QS=null;
+let MODE="qcm",QS=null;
 const qcmOf=i=>i.qcm||(window.QCM||{})[i.id]||null;
-function modeBar(){const has=!!qcmOf(cur);if(!cur.n)return `<div class="modes"><button data-m="qcm" aria-pressed="true">☑️ QCM interactif</button></div>`;return `<div class="modes"><button data-m="arbre" aria-pressed="${MODE==="arbre"||!has}">🌱 Arbre QROC</button>${has?`<button data-m="qcm" aria-pressed="${MODE==="qcm"}">☑️ QCM interactif</button>`:""}</div>`}
+function modeBar(){const has=!!qcmOf(cur);if(!cur.n)return `<div class="modes"><button data-m="qcm" aria-pressed="true">☑️ QCM interactif</button></div>`;return `<div class="modes">${has?`<button data-m="qcm" aria-pressed="${MODE==="qcm"}">☑️ QCM interactif</button>`:""}<button data-m="arbre" aria-pressed="${MODE==="arbre"||!has}">🌱 Réponses écrites</button></div>`}
 function bindModes(){document.querySelectorAll(".modes [data-m]").forEach(b=>b.onclick=()=>{MODE=b.dataset.m;start()})}
 function start(){if((MODE==="qcm"||!cur.n)&&qcmOf(cur)){QS={i:0,a:{},v:{}};qcmView()}else{path=[];go(cur.start)}}
 function note(q,sel){const ok=q.ok,n=q.opts.length,g=sel.filter(x=>ok.includes(x)).length,bad=sel.filter(x=>!ok.includes(x)).length,miss=ok.length-g;
